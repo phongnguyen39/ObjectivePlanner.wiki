@@ -6,4 +6,8 @@ CheatSheets: https://medium.com/better-programming/modern-frontend-hacking-cheat
 
 Prep Sheets: Job Interview or exam - specific preparation spreadsheets with Time Allotment breakdown
 
+End Goal: Something like this with React Components https://codepen.io/fethiissa/pen/agXXYX
+
+
+
 
