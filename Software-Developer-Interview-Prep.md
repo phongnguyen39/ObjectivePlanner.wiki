@@ -1,4 +1,4 @@
-*** Software Developer Interview Prep ***
+###### Software Developer Interview Prep
 
 Analytical & Problem Solving I/II/III
 
