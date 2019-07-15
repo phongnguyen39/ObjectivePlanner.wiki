@@ -2,13 +2,14 @@
 ### Product Design Questions: 
 
 Use CIRCLES Method: 
-1. Comprehend the Goddamn Situation 
-2. Identify many customers' Pain Points 
-3. Report user Needs - Show Empathy! 
-4. Cut and Prioritize (ex. using a Matrix) 
-5. List 3 (Big, Hairy, Creative) Solutions 
-6. Evaluate Tradeoffs(Pro/Con) pick 1! 
-7. Summarize and Conclude
+* Comprehend the Situation
+* Ask clarifying Questions
+* Identify many customers' Pain Points 
+* Report user Needs - Show Empathy! 
+* Cut and Prioritize (ex. using a Matrix) 
+* List 3 (Big, Hairy, Creative) Solutions 
+* Evaluate Tradeoffs(Pro/Con) pick 1! 
+* Summarize and Conclude
 
 
 ### Estimation Questions:
