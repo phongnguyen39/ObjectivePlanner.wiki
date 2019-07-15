@@ -1,6 +1,6 @@
-###### Software Developer Interview Prep
+## Software Developer Interview Prep
 
-Analytical & Problem Solving I/II/III
+### Analytical & Problem Solving I/II/III
 
 * Did you need much help solving the problem? 
 * How optimal was your solution? How long did it take you to arrive at a solution? 
@@ -13,7 +13,7 @@ Analytical & Problem Solving I/II/III
 * III - Time & Space Complexity: Big - O Notation: O(1) - O(N) - O(log(N)) - O(N2 ) 
 
 
-White-boarding &/or Coding Skills
+### White-boarding &/or Coding Skills
 
 * Understand Problem and what data structure / algorithms to apply
 * Translate as you talk out loud to ask clarifying questions
@@ -25,18 +25,18 @@ White-boarding &/or Coding Skills
 * Think of Edge cases and Potential Errors and adjust solution as necessary
 
 
-Past Experience OR Portfolio Projects
+### Past Experience OR Portfolio Projects
 
 * Experience: Have you made good technical decisions in the past? 
 * Have you built interesting, challenging projects? 
 * Have you shown drive, initiative, and other important factors?  
 
-Communication Skills/ Culture Fit
+### Communication Skills/ Culture Fit
 
 * Do your personality and values fit with the company and team? 
 * Did you communicate well with your interviewer? 
 
-Technical Knowledge/ CS Fundamentals
+### Technical Knowledge/ CS Fundamentals
 
 * Do you have a strong foundation in computer science and the relevant technologies?
 * If you don’t come from a CS background, familiarize yourself with at least with job specific info. 
