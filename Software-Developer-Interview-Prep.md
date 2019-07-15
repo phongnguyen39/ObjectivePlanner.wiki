@@ -46,4 +46,4 @@ Company/Role specific Preparation
 * Read the company’s mission and vision statements to get an idea of their north star.
 * Reverse Engineer job description and requirements to tailor well thought out answers.
 
-(Source: Cracking the Coding Interview)
+(Source: Cracking the Coding Interview by Gayle L. McDowell)
